@@ -324,3 +324,199 @@ footer #Copyright p{
     flex-wrap: wrap;
 }
 
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Prevent long content from causing horizontal scrolling */
+html {
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Make media fluid by default */
+img,
+video {
+    max-width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    header {
+        padding: 32px 16px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    #header header nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #header header nav a {
+        margin: 0;
+        padding: 9px 16px;
+    }
+
+    #Main {
+        width: 100%;
+        max-width: 100%;
+        margin: 25px auto;
+        padding: 0 16px;
+    }
+
+    section,
+    #About {
+        width: 100%;
+        padding: 24px;
+    }
+
+    #Project-Container {
+        flex-direction: column;
+    }
+
+    #Project-Container article {
+        width: 100%;
+    }
+
+    #video video {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    footer {
+        width: calc(100% - 32px);
+        margin: 0 16px 16px;
+        padding: 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    header {
+        padding: 26px 12px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    #header header p {
+        font-size: 14px;
+    }
+
+    #header header nav {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 220px;
+        margin: 15px auto 0;
+    }
+
+    #header header nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    #Main {
+        padding: 0 10px;
+        margin: 18px auto;
+    }
+
+    section,
+    #About {
+        padding: 18px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 21px;
+        padding-left: 9px;
+    }
+
+    #About img {
+        width: 160px;
+        height: 160px;
+        margin: 18px 0;
+    }
+
+    #About img:hover {
+        transform: none;
+    }
+
+    #About p {
+        font-size: 15px;
+        line-height: 1.6;
+        padding: 14px;
+    }
+
+    #Project-Container {
+        gap: 14px;
+        margin: 20px 0;
+    }
+
+    #Project-Container article {
+        padding: 17px;
+    }
+
+    #Project-Container article h3 {
+        font-size: 18px;
+    }
+
+    #Projects #Skills ul {
+        gap: 8px;
+    }
+
+    #Projects #Skills ul li {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+
+    #video video {
+        width: 100%;
+        height: auto;
+        margin-top: 5px;
+    }
+
+    footer {
+        width: calc(100% - 20px);
+        margin: 0 10px 10px;
+        padding: 20px 16px;
+    }
+
+    footer h2 {
+        font-size: 21px;
+    }
+
+    footer form {
+        width: 100%;
+    }
+
+    footer div form input,
+    footer div form textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    footer form button {
+        width: 100%;
+    }
+
+    footer #Copyright {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
